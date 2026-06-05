@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John",
+      "lastName": "Gutierrez",
+      "role": "admin",
+      "email": "jjhonson@email.com",
+      "password": "123"
+    },
+    {
+      "id": 2,
+      "name": "Mary",
+      "lastName": "Gomez",
+      "role": "customer",
+      "email": "mary@icloud.me",
+      "password": "qwe"
+    },
+    {
+      "name": "Alejandro",
+      "lastName": "Villanueva",
+      "email": "alejandro.villanuevaorozco@gmail.com",
+      "role": "admin",
+      "password": "Admin123",
+      "id": 3
+    },
+    {
+      "name": "Didian",
+      "lastName": "Cassiani",
+      "email": "didi@gmail.com",
+      "role": "admin",
+      "password": "Admin123",
+      "id": 4
+    },
+    {
+      "name": "Eimy",
+      "lastName": "Asdasda",
+      "email": "eimy@gmail.com",
+      "role": "customer",
+      "password": "Loca",
+      "id": 5
+    }
+  ],
+  "vehicle": [
+    {
+      "id": 1,
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": 2,
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ]
+}
